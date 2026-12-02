@@ -1,5 +1,5 @@
 # GPAge
-
+https://github.com/jialeling/GPAge/blob/main/README.md
 This repository implements the GPAge expansion history and its unified dark-fluid perturbations in CLASS v3.3.3. The dark fluid accounts for cold dark matter and dark energy, and its effective rest-frame sound speed is set to zero.
 
 ## Run the example
@@ -19,4 +19,4 @@ The [modification manual](modification_manual.md) explains how the GPAge paramet
 
 ## How to cite us
 
-If you use GPAge for further discussion, please cite arXiv:2610.30961v1.
+If you use GPAge for further discussion, please cite [arXiv:2610.30961v1].
