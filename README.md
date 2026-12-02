@@ -16,4 +16,4 @@ The [modification manual](modification_manual.md) explains how the GPAge paramet
 
 ## How to cite us
 
-If you use GPAge for further discussion, please cite [arXiv:2610.30961v1](https://arxiv.org/abs/2610.30961).
+If you use GPAge or this code in your research, please cite [arXiv:2610.30961v1](https://arxiv.org/abs/2610.30961).
