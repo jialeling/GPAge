@@ -23,13 +23,11 @@ $$
 Ht-\frac{2}{3}f&=\left[p_{\rm age}-\frac{2}{3}f_0(1+\eta_1+\eta_2+\eta_3)\right]u\\
 &+\frac{2}{3}f_0(\eta_1+2\eta_2+3\eta_3)u^2-\frac{2}{3}f_0(\eta_2+3\eta_3)u^3+\frac{2}{3}f_0\eta_3u^4.
 \end{aligned}
-\tag{2.7}
 $$
 
 Here $r=\tau/\tau_{\ast}=y/y_{\ast}$, $f=(r+1)(r+3)/(r+2)^2$ and $f_0=f(\tau_0)$.
 
 The code starts deep in radiation domination with $a_{\rm ini}^2=2\sqrt{\Omega_{\rm r}}\,x_{\rm ini}$, where $\Omega_{\rm r}$ sets the radiation normalization from photons and relativistic neutrinos in the example. It sets $y(x_{\rm ini})=0$ at this starting point and integrates
-
 $$
 \frac{d\ln a}{d\ln x}=x\frac{H}{H_0},
 \qquad
